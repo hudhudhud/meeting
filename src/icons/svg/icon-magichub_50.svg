@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="51px" height="50px" viewBox="0 0 51 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon_magichub_50</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="会议室详情" transform="translate(-32.000000, -398.000000)">
+            <g id="icon/magichub_50" transform="translate(32.750000, 398.000000)">
+                <rect id="矩形" fill="#F2F4F9" x="0.0212682374" y="0" width="50" height="50" rx="4"></rect>
+                <line x1="22.3883189" y1="25.5225396" x2="17.4291207" y2="36.0774604" id="直线-2" stroke="#1A6EFF" stroke-width="1.88" stroke-linecap="round" stroke-linejoin="bevel" fill-rule="nonzero"></line>
+                <line x1="32.0883189" y1="26.3848563" x2="27.4873854" y2="36.0774604" id="直线-2备份" stroke="#1A6EFF" stroke-width="1.88" stroke-linecap="round" stroke-linejoin="bevel" fill-rule="nonzero" transform="translate(29.787852, 31.231158) scale(-1, 1) translate(-29.787852, -31.231158) "></line>
+                <path d="M31.6633542,32 L17.8172004,32 C16.1178627,32 14.7402773,30.3882251 14.7402773,28.4 L14.7402773,17.6 C14.7402773,15.6117749 16.1178627,14 17.8172004,14 L31.6633542,14 C33.3626919,14 34.7402773,15.6117749 34.7402773,17.6 L34.7402773,28.4 C34.7402773,30.3882251 33.3626919,32 31.6633542,32 Z M31.1201663,19.4208946 L29.8215607,19.7493431 L27.2236109,20.4062402 L27.5715308,21.6320696 L29.4130688,21.1667084 L26.3431002,24.0624467 L22.1422071,20.4083683 L17.3880401,24.8974011 L18.3387258,25.794782 L22.1296495,22.2180274 L26.2108758,25.640844 L26.2293429,25.6259467 L26.408843,25.794782 L30.4546125,21.9782529 L30.8660592,23.4268314 L32.1617101,23.0983829 L31.4651315,20.6467241 L31.1201663,19.4208946 Z" id="形状" fill="#1A6EFF" fill-rule="nonzero"></path>
+            </g>
+        </g>
+    </g>
+</svg>

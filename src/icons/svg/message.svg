@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="13px" viewBox="0 0 14 13" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63.1 (92452) - https://sketch.com -->
+    <title>会议议题</title>
+    <desc>Created with Sketch.</desc>
+    <g id="H5" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="预约会议" transform="translate(-16.000000, -553.000000)">
+            <g id="会议议题" transform="translate(15.000000, 551.000000)">
+                <rect id="矩形" fill-opacity="0" fill="#D8D8D8" x="0" y="0" width="16" height="16"></rect>
+                <path d="M3,3 L13,3 C13.5522847,3 14,3.44771525 14,4 L14,11.5 C14,12.0522847 13.5522847,12.5 13,12.5 L9.75,12.5 C9.59262135,12.5 9.44442719,12.5740971 9.35,12.7 L8.4,13.9666667 C8.23431458,14.1875806 7.9209139,14.2323521 7.7,14.0666667 C7.66209717,14.0382395 7.62842712,14.0045695 7.6,13.9666667 L6.65,12.7 C6.55557281,12.5740971 6.40737865,12.5 6.25,12.5 L3,12.5 C2.44771525,12.5 2,12.0522847 2,11.5 L2,4 C2,3.44771525 2.44771525,3 3,3 Z" id="矩形" stroke="#444444"></path>
+                <path d="M6,7.5 L6,8.5 L4,8.5 L4,7.5 L6,7.5 Z M9,7.5 L9,8.5 L7,8.5 L7,7.5 L9,7.5 Z M12,7.5 L12,8.5 L10,8.5 L10,7.5 L12,7.5 Z" id="形状结合" fill="#444444"></path>
+            </g>
+        </g>
+    </g>
+</svg>

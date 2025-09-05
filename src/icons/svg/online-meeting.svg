@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="12px" viewBox="0 0 14 12" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63.1 (92452) - https://sketch.com -->
+    <title>线上会议</title>
+    <desc>Created with Sketch.</desc>
+    <g id="H5" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="预约会议" transform="translate(-16.000000, -467.000000)">
+            <g id="线上会议" transform="translate(15.000000, 465.000000)">
+                <rect id="bg-3" fill-opacity="0" fill="#D8D8D8" x="0" y="0" width="16" height="16"></rect>
+                <rect id="矩形" stroke="#444444" x="2" y="3" width="12" height="8.5" rx="1"></rect>
+                <rect id="矩形" fill="#444444" x="4" y="13" width="8" height="1" rx="0.5"></rect>
+                <path d="M8.58320503,5.87480754 L10.3963533,8.59452998 C10.4269886,8.64048285 10.4145712,8.70256978 10.3686183,8.73320503 C10.3521916,8.7441562 10.3328908,8.75 10.3131483,8.75 L6.68685171,8.75 C6.63162323,8.75 6.58685171,8.70522847 6.58685171,8.65 C6.58685171,8.6302575 6.59269551,8.61095673 6.60364668,8.59452998 L8.41679497,5.87480754 C8.44743022,5.82885468 8.50951715,5.81643729 8.55547002,5.84707253 C8.56645525,5.85439602 8.57588154,5.86382232 8.58320503,5.87480754 Z" id="三角形" stroke="#444444" transform="translate(8.500000, 7.250000) rotate(90.000000) translate(-8.500000, -7.250000) "></path>
+            </g>
+        </g>
+    </g>
+</svg>
